@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Cirra",
+    "slug": "cirra-chat",
+    "scheme": "cirra",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "plugins": ["expo-router"],
+    "android": { "package": "com.cirra.course" },
+    "ios": { "bundleIdentifier": "com.cirra.course" },
+    "web": { "bundler": "metro" }
+  }
+}
